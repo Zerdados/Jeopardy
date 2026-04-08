@@ -1,0 +1,124 @@
+{
+  "categories": [
+    {
+      "id": "history",
+      "title": "History",
+      "items": [
+        {
+          "id": "history-1",
+          "value": 100,
+          "question": "This ancient wonder was located in the city of Alexandria.",
+          "answer": "The Lighthouse of Alexandria"
+        },
+        {
+          "id": "history-2",
+          "value": 200,
+          "question": "The document signed in 1215 that limited the power of the English king.",
+          "answer": "Magna Carta"
+        },
+        {
+          "id": "history-3",
+          "value": 300,
+          "question": "He was the first emperor to unify China.",
+          "answer": "Qin Shi Huang"
+        }
+      ]
+    },
+    {
+      "id": "science",
+      "title": "Science",
+      "items": [
+        {
+          "id": "science-1",
+          "value": 100,
+          "question": "The force that keeps planets in orbit around the sun.",
+          "answer": "Gravity"
+        },
+        {
+          "id": "science-2",
+          "value": 200,
+          "question": "The most abundant gas in Earth’s atmosphere.",
+          "answer": "Nitrogen"
+        },
+        {
+          "id": "science-3",
+          "value": 300,
+          "question": "This cell organelle is known as the powerhouse of the cell.",
+          "answer": "Mitochondria"
+        }
+      ]
+    },
+    {
+      "id": "literature",
+      "title": "Literature",
+      "items": [
+        {
+          "id": "literature-1",
+          "value": 100,
+          "question": "The author of 'Romeo and Juliet'.",
+          "answer": "William Shakespeare"
+        },
+        {
+          "id": "literature-2",
+          "value": 200,
+          "question": "This English novelist wrote '1984'.",
+          "answer": "George Orwell"
+        },
+        {
+          "id": "literature-3",
+          "value": 300,
+          "question": "Author of the epic poem 'The Odyssey'.",
+          "answer": "Homer"
+        }
+      ]
+    },
+    {
+      "id": "sports",
+      "title": "Sports",
+      "items": [
+        {
+          "id": "sports-1",
+          "value": 100,
+          "question": "This sport uses a puck and an ice rink.",
+          "answer": "Ice hockey"
+        },
+        {
+          "id": "sports-2",
+          "value": 200,
+          "question": "The global soccer competition held every four years.",
+          "answer": "The FIFA World Cup"
+        },
+        {
+          "id": "sports-3",
+          "value": 300,
+          "question": "A basketball shot made from beyond the three-point line.",
+          "answer": "A three-pointer"
+        }
+      ]
+    },
+    {
+      "id": "technology",
+      "title": "Technology",
+      "items": [
+        {
+          "id": "technology-1",
+          "value": 100,
+          "question": "This company created the iPhone.",
+          "answer": "Apple"
+        },
+        {
+          "id": "technology-2",
+          "value": 200,
+          "question": "The protocol used to transfer web pages over the internet.",
+          "answer": "HTTP"
+        },
+        {
+          "id": "technology-3",
+          "value": 300,
+          "question": "This acronym stands for Artificial Intelligence.",
+          "answer": "AI"
+        }
+      ]
+    }
+  ]
+}
